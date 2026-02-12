@@ -1,4 +1,4 @@
 # princerawat-demo
 This is my first Git Repository. 
 <br>
-Author - Prince Rawat
+Author - Prince (repo)
